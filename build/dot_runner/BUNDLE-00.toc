@@ -1,0 +1,3 @@
+([('dot_runner',
+   '/Users/jungminlee/Desktop/PythonCoding/dist/dot_runner',
+   'EXECUTABLE')],)
